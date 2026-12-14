@@ -1,0 +1,9 @@
+Command: make clean && make && make test
+
+Result:
+28 tests passed
+
+Demo commands:
+./accumulator examples/sum.asm              -> 55
+./accumulator examples/uppercase.asm --input hello -> HELLO
+./accumulator examples/multiply.asm          -> 42
